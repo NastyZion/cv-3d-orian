@@ -225,7 +225,7 @@ export default function App() {
   }
 
   return (
-    <main className="bg-black min-h-screen text-white relative w-full overflow-x-hidden">
+    <main className="bg-black min-h-screen text-white relative w-full overflow-x-hidden" translate="no">
       <canvas ref={canvasRef} className="fixed inset-0 w-full h-full z-0 pointer-events-none" />
 
       <div id="scroll-container" className="relative z-10 w-full">
